@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    scroll-behavior: smooth;
+    font-family: "Ubuntu";
+    min-height: 100vh;
+}
+
+.d_none{
+    display: none;
+}
